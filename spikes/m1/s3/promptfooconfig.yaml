@@ -1,0 +1,19 @@
+prompts:
+  - Does an explicit zero interest rate trigger the default lookup?
+providers:
+  - file://provider.py
+defaultTest:
+  options:
+    disableConversationVar: true
+  assert:
+    - type: python
+      value: file://grader.py:behavior
+    - type: python
+      value: file://grader.py:completeness
+    - type: python
+      value: file://grader.py:validity
+tests:
+  - vars: {fixture: 1}
+  - vars: {fixture: 2}
+  - vars: {fixture: 3}
+  - vars: {fixture: 4}
