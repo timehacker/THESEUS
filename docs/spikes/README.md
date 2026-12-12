@@ -1,6 +1,6 @@
 # M1 | Feasibility spikes
 
-**Status:** specified, pending execution. These are independent investigations. Start with S1. A reproducible negative result can settle a hypothesis. Record what failed and what remains possible.
+**Status — complete.** See [S1 source provenance](S1.md), [S2 COBOL replay](S2.md) and [S3 evidence grading](S3.md) for commands, results and limits. These are independent investigations. Start with S1 when reproducing the milestone.
 
 Use the [fixed CardDemo revision](https://github.com/aws-samples/aws-mainframe-modernization-carddemo/tree/59cc6c2fd7ebd7ef7925cad552a01a4b8b6e4d5e). Keep original inputs read-only. Use temporary copies for mutations. No model calls, production systems or application database are needed.
 
